@@ -1,0 +1,8 @@
+# Personal data: listings, ratings, artifact URL, logs
+data/
+prefs.yaml
+.claude/settings.local.json
+
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,26 @@
+{
+  "_note": "Fictional sample listings used only to render README screenshots. Not real properties.",
+  "run": {"date": "2026-12-03", "counts": {"new": 7, "changed": 1, "seen": 31, "gone": 2}, "portals_blocked": []},
+  "listings": [
+    {"uid": "nobroker:demo1", "portal": "nobroker", "title": "2 BHK in Maple Grove Residency", "locality": "HSR Layout", "society": "Maple Grove Residency", "bhk": 2, "sqft": 1240, "rent": 38000, "deposit": 200000, "furnishing": "semi", "floor": 3, "total_floors": 6, "owner_type": "owner", "posted_on": "2026-12-01", "first_seen": "2026-12-03", "status": "new", "rent_history": [["2026-12-03", 38000]], "score": 86, "commute_min": 25, "confidence": "high",
+     "why": "₹38k for 1,240 sqft in a gated society, 25 min to Bellandur. That's 11% below the HSR 2 BHK median.",
+     "pros": ["Gated, with lift and power backup", "Two balconies, east facing", "Owner listing, posted 2 days ago"], "cons": ["Covered parking for one car only"], "questions": ["Is maintenance included in the rent?", "Are pets allowed?"], "red_flags": [], "url": "https://www.nobroker.in/"},
+    {"uid": "housing:demo2", "portal": "housing", "title": "2 BHK near Agara Lake", "locality": "HSR Layout", "society": "Lakeview Enclave", "bhk": 2, "sqft": 1180, "rent": 34000, "deposit": 150000, "furnishing": "full", "floor": 5, "total_floors": 9, "owner_type": "owner", "posted_on": "2026-11-27", "first_seen": "2026-11-28", "status": "changed", "rent_history": [["2026-11-28", 37000], ["2026-12-03", 34000]], "score": 81, "commute_min": 28, "confidence": "med", "also_on": ["nobroker:demo9"],
+     "why": "Fully furnished, and the price just dropped by ₹3k. The lake-facing balcony fits your nice-to-haves.",
+     "pros": ["Fully furnished", "Price dropped ₹3k", "Gym and pool"], "cons": ["Building is 9 years old"], "questions": ["What appliances are included?"], "red_flags": [], "url": "https://housing.com/"},
+    {"uid": "nobroker:demo3", "portal": "nobroker", "title": "2 BHK, 6th Block Koramangala", "locality": "Koramangala", "society": null, "bhk": 2, "sqft": 1100, "rent": 44000, "deposit": 300000, "furnishing": "semi", "floor": 2, "total_floors": 4, "owner_type": "owner", "posted_on": "2026-11-20", "first_seen": "2026-11-22", "status": "seen", "rent_history": [["2026-11-22", 44000]], "score": 64, "commute_min": 40, "confidence": "med",
+     "why": "Great location, but it's near the top of your budget and the commute is 40 min at peak.",
+     "pros": ["Walk to restaurants and the metro", "Owner listing"], "cons": ["Deposit is about 7 months of rent", "Standalone building, no gym"], "questions": ["Is the deposit negotiable?"], "red_flags": [], "url": "https://www.nobroker.in/"},
+    {"uid": "nobroker:demo4", "portal": "nobroker", "title": "2 BHK independent floor, Sector 2", "locality": "HSR Layout", "society": null, "bhk": 2, "sqft": 1000, "rent": 23000, "deposit": 100000, "furnishing": "unfurnished", "floor": 1, "total_floors": 3, "owner_type": "owner", "posted_on": "2026-09-14", "first_seen": "2026-11-30", "status": "seen", "rent_history": [["2026-11-30", 23000]], "score": 41, "commute_min": 30, "confidence": "low",
+     "why": "Cheap for HSR, but it was posted 80 days ago and still says 'available immediately'.",
+     "pros": ["Lowest rent in the area"], "cons": ["No lift", "Unfurnished"], "questions": ["Why hasn't it been rented yet?"], "red_flags": ["Rent 32% below median", "Old posting still 'immediately available'"], "url": "https://www.nobroker.in/"},
+    {"uid": "housing:demo5", "portal": "housing", "title": "2 BHK in Cedar Heights", "locality": "Bellandur", "society": "Cedar Heights", "bhk": 2, "sqft": 1320, "rent": 41000, "deposit": 200000, "furnishing": "semi", "floor": 11, "total_floors": 14, "owner_type": "owner", "posted_on": "2026-12-02", "first_seen": "2026-12-03", "status": "new", "rent_history": [["2026-12-03", 41000]], "score": 78, "commute_min": 12, "confidence": "high",
+     "why": "A 12 min commute and the largest flat in budget. Rent is about at the Bellandur median.",
+     "pros": ["Shortest commute", "1,320 sqft", "Clubhouse and pool"], "cons": ["Flooding reported nearby in monsoon"], "questions": ["Any water-logging in the basement?"], "red_flags": [], "url": "https://housing.com/"}
+  ],
+  "ratings": {
+    "nobroker_demo1": {"uid": "nobroker:demo1", "stars": 5, "status": "shortlist", "note": "Visit Saturday"},
+    "housing_demo2": {"uid": "housing:demo2", "stars": 4, "status": null, "note": ""},
+    "nobroker_demo4": {"uid": "nobroker:demo4", "stars": 1, "status": "reject", "note": "No lift"}
+  }
+}

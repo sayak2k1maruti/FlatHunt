@@ -1,0 +1,37 @@
+# FlatHunt search preferences (template). `/flathunt setup` copies this to prefs.yaml (git-ignored) and fills it in.
+city: Bengaluru
+
+# Where you commute to. Used to rank localities and estimate travel time.
+commute_anchor:
+  name: null            # e.g. "Embassy Tech Village, Bellandur"
+  max_minutes: 45       # one way, at peak time
+  mode: car             # car | metro | bike
+
+localities: []          # e.g. [HSR Layout, Koramangala, Bellandur]. Leave empty to let the agent suggest some.
+
+bhk: [2]                # acceptable BHK counts
+rent:
+  min: null
+  max: null             # INR per month, excluding maintenance
+  max_deposit_months: 6
+min_sqft: null
+furnishing: [semi, full]        # any of: unfurnished, semi, full
+tenant_type: family             # family | bachelor | company. Portals filter listings on this.
+move_in_by: null                # YYYY-MM-DD
+
+must_have: []           # e.g. [lift, power backup, covered parking, gated society]
+deal_breakers: []       # e.g. [broker, ground floor, no parking, non-veg not allowed]
+nice_to_have: []        # e.g. [balcony, gym, pool, east-facing]
+
+portals:
+  nobroker: true
+  housing: true
+  magicbricks: false
+  "99acres": false
+
+limits:
+  listings_per_locality_per_portal: 30
+  detail_pages_per_portal: 15
+  max_localities_per_run: 5
+
+notify_score_threshold: 80
