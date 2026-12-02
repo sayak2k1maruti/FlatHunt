@@ -190,6 +190,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
     const onlyNew = document.getElementById("f-new").checked;
     const sort = document.getElementById("f-sort").value;
     let rows = [...state.listings.values()].filter(l => {
+      if (l.hidden) return false; // filtered out by scoring; kept only so the agent knows it has seen it
       const b = bucket(l), r = rating(l.id);
       if (state.tab === "matches" && b === "rejected") return false;
       if (state.tab === "shortlist" && b !== "shortlist") return false;
@@ -213,6 +214,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   function counts() {
     const c = { matches: 0, shortlist: 0, rejected: 0, unrated: 0 };
     for (const l of state.listings.values()) {
+      if (l.hidden) continue;
       const b = bucket(l); if (b !== "rejected") c.matches++; if (b === "shortlist") c.shortlist++; if (b === "rejected") c.rejected++;
       const r = rating(l.id); if (!r.stars && !r.status) c.unrated++;
     }
@@ -321,7 +323,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   });
   for (const id of ["f-sort", "f-loc", "f-max", "f-new"]) document.getElementById(id).addEventListener("input", render);
   try {
-    const t = localStorage.getItem("fh-tab");
+    const t = localStorage.getItem("fh-tab"); // per-viewer convenience only
     if (t) { const b = document.querySelector(`.tab[data-tab="${t}"]`); if (b) b.click(); }
   } catch {}
 

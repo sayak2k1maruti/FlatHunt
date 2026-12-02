@@ -38,7 +38,7 @@ Subcommands (from `$ARGUMENTS`, default `run`):
 5. Update `last_ratings_sync` in `data/state.json`.
 
 ## report
-Build or rebuild `report/index.html` (load the `artifact-capabilities` and `artifact-design` skills first). Publish it with the `db` capability, then save its URL in `data/state.json > artifact_url`. When republishing, use the same `file_path`. Data lives in the artifact's DB, not in the HTML.
+Build or rebuild `report/index.html` (load the `artifact-capabilities` and `artifact-design` skills first). Publish it with the `db` capability and these rules: `listings` and `runs` read `view`, write `owner`; `config` read and write `owner`. Then save its URL in `data/state.json > artifact_url`. When republishing, use the same `file_path`. Data lives in the artifact's DB, not in the HTML.
 
 ## status
 Print the store's counts by state, the last run date, the number of ratings, the shortlist and the artifact link.

@@ -18,6 +18,17 @@ python3 -m unittest discover tests
 4. **Scoring.** If a flat's score looks wrong, open an issue with the listing fields, the score and what you expected, then propose a change to `.claude/skills/flathunt/scoring.md`.
 5. **The report page** (`report/index.html`). Possible additions: a map view, a side-by-side comparison of shortlisted flats, export to a sheet.
 
+## Two versions, shared files
+
+The Claude Code version (`.claude/`) and the Claude app version (`claude-app-skill/`) share three files. Edit them in one place only:
+- `.claude/skills/flathunt/scoring.md`: the scoring rubric
+- `.claude/skills/flathunt/portal-guide.md`: portal entry points, search method and fields
+- `report/index.html`: the report page
+
+After changing any of these, or `claude-app-skill/flathunt/SKILL.md`, run `scripts/build-app-skill.sh` and commit the updated `dist/flathunt-skill.zip`.
+
+You can contribute without Claude Code: `store.py`, the tests, the report page and the docs only need Python and Chrome. You can test the app version just by uploading the zip in the Claude desktop app.
+
 ## Ground rules
 
 - **Never commit personal data.** `data/` and `prefs.yaml` are git-ignored, so keep them that way. Sample data for tests or docs must be fictional.
